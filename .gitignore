@@ -1,0 +1,9 @@
+# Build
+bin/
+obj/
+
+# IDEs
+.vs/
+.idea/
+*.user
+*.suo
